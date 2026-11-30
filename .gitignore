@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+data/csse_covid_19_daily_reports/
+.DS_Store
+Thumbs.db
